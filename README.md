@@ -8,13 +8,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
