@@ -19,8 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
+| [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
