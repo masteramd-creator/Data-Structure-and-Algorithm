@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -29,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
