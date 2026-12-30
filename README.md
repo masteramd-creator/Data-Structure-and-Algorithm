@@ -12,11 +12,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -28,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
@@ -41,4 +44,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
