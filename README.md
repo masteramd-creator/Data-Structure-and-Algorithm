@@ -5,11 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
@@ -34,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
