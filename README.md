@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
@@ -53,4 +54,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/1791-find-center-of-star-graph) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
