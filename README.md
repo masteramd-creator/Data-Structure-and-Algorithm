@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
+| [0991-broken-calculator](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0991-broken-calculator) |
 | [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0991-broken-calculator](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0991-broken-calculator) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Graph Theory
 |  |
