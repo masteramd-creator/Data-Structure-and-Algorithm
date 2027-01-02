@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
@@ -79,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/masteramd-creator/Data-Structure-and-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
